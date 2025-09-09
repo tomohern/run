@@ -14,7 +14,7 @@ BASE_URL="https://raw.githubusercontent.com/tomohern/keytests/refs/heads/main/${
 
 
 # Output directory
-OUTDIR="/home/csats/update"
+OUTDIR="/home/csats/run"
 
 # Filenames to download
 FILES=("1" "2" "3" "4")
